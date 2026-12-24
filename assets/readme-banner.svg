@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Frosty Labyrinth Slide — 3D Arctic Labyrinth">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#030b18" />
+      <stop offset="45%" stop-color="#061a36" />
+      <stop offset="100%" stop-color="#0a2e52" />
+    </linearGradient>
+    <linearGradient id="aurora1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#24e3ff" stop-opacity="0" />
+      <stop offset="28%" stop-color="#48ffd8" stop-opacity="0.48" />
+      <stop offset="60%" stop-color="#58b8ff" stop-opacity="0.34" />
+      <stop offset="85%" stop-color="#9e7bff" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#24e3ff" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="aurora2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5cf5ff" stop-opacity="0" />
+      <stop offset="40%" stop-color="#7efaff" stop-opacity="0.36" />
+      <stop offset="72%" stop-color="#38ffa8" stop-opacity="0.30" />
+      <stop offset="100%" stop-color="#5cf5ff" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="55%" stop-color="#c9f7ff" />
+      <stop offset="100%" stop-color="#5ce4ff" />
+    </linearGradient>
+    <linearGradient id="iceRidge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#196699" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#05182e" stop-opacity="0.98" />
+    </linearGradient>
+    <radialGradient id="portalGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8affff" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#1cbfff" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#061428" stop-opacity="0" />
+    </radialGradient>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="auroraBlur" x="-10%" y="-40%" width="120%" height="180%">
+      <feGaussianBlur stdDeviation="18" />
+    </filter>
+  </defs>
+
+  <!-- Night Sky Backdrop -->
+  <rect width="1200" height="320" rx="22" fill="url(#sky)" />
+
+  <!-- Subtle Starfield -->
+  <g fill="#e8fbff" opacity="0.85">
+    <circle cx="92" cy="48" r="1.5" />
+    <circle cx="164" cy="96" r="1.1" opacity="0.7" />
+    <circle cx="240" cy="38" r="1.8" />
+    <circle cx="328" cy="72" r="1.0" opacity="0.6" />
+    <circle cx="430" cy="29" r="1.4" />
+    <circle cx="520" cy="64" r="1.2" opacity="0.7" />
+    <circle cx="678" cy="34" r="1.6" />
+    <circle cx="754" cy="68" r="1.0" opacity="0.65" />
+    <circle cx="842" cy="42" r="1.7" />
+    <circle cx="930" cy="84" r="1.1" opacity="0.75" />
+    <circle cx="1018" cy="36" r="1.5" />
+    <circle cx="1108" cy="74" r="1.8" />
+    <circle cx="1152" cy="40" r="1.1" opacity="0.6" />
+  </g>
+
+  <!-- Aurora Borealis Ribbons -->
+  <path d="M-20,120 C180,30 340,150 560,78 C780,8 960,132 1220,42 L1220,135 C980,205 780,82 560,145 C340,210 180,98 -20,178 Z" fill="url(#aurora1)" filter="url(#auroraBlur)" />
+  <path d="M40,95 C260,18 460,115 690,52 C880,0 1030,90 1220,25 L1220,90 C1020,155 860,62 670,112 C450,170 250,82 40,150 Z" fill="url(#aurora2)" filter="url(#auroraBlur)" />
+
+  <!-- Concentric Glacial Labyrinth Emblem (Left & Right decorative rings) -->
+  <g transform="translate(152,162)" opacity="0.92">
+    <circle cx="0" cy="0" r="102" fill="url(#portalGlow)" />
+    <circle cx="0" cy="0" r="88" fill="none" stroke="#62ecff" stroke-width="5" stroke-dasharray="140 24 190 24 120 24" opacity="0.75" />
+    <circle cx="0" cy="0" r="64" fill="none" stroke="#9cfaff" stroke-width="4.5" stroke-dasharray="90 22 110 22 100 22" opacity="0.82" />
+    <circle cx="0" cy="0" r="40" fill="none" stroke="#45d2ff" stroke-width="4" stroke-dasharray="55 20 80 20 50 20" opacity="0.88" />
+    <circle cx="0" cy="0" r="16" fill="#7cf9ff" filter="url(#softGlow)" />
+    <circle cx="0" cy="0" r="8" fill="#ffffff" />
+  </g>
+
+  <g transform="translate(1048,162)" opacity="0.92">
+    <circle cx="0" cy="0" r="98" fill="url(#portalGlow)" />
+    <!-- Faceted Ice Crystal Star -->
+    <polygon points="0,-66 20,-18 68,0 20,18 0,66 -20,18 -68,0 -20,-18" fill="none" stroke="#7bf6ff" stroke-width="3" opacity="0.8" />
+    <polygon points="0,-48 16,-14 48,0 16,14 0,48 -16,14 -48,0 -16,-14" fill="#5ce8ff" fill-opacity="0.24" stroke="#d8fcff" stroke-width="2" />
+    <polygon points="0,-24 10,0 0,24 -10,0" fill="#a8fbff" filter="url(#softGlow)" />
+  </g>
+
+  <!-- Foreground Ice Mountains -->
+  <path d="M0,255 L110,205 L210,248 L345,192 L460,256 L615,212 L740,258 L890,196 L1025,248 L1120,210 L1200,245 L1200,320 L0,320 Z" fill="url(#iceRidge)" opacity="0.6" />
+  <path d="M0,278 L160,242 L310,282 L490,248 L675,286 L840,246 L1020,282 L1200,248 L1200,320 L0,320 Z" fill="#041528" opacity="0.9" />
+
+  <!-- Eyebrow -->
+  <text x="600" y="96" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="4" fill="#82f6ff">
+    3D ARCTIC LABYRINTH  •  55+ LEVELS  •  YOUTUBE PLAYABLES READY
+  </text>
+
+  <!-- Main Title -->
+  <text x="600" y="168" text-anchor="middle" font-family="Segoe UI, Impact, Arial Black, sans-serif" font-size="62" font-weight="900" letter-spacing="1.5" fill="url(#titleGrad)" filter="url(#softGlow)">
+    FROSTY LABYRINTH SLIDE
+  </text>
+
+  <!-- Subtitle -->
+  <text x="600" y="212" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="500" fill="#c7ecff" opacity="0.95">
+    Tilt rotating glacial mazes, chase the aurora, ride your husky pup &amp; outrun the avalanche
+  </text>
+
+  <!-- Pill Badges Row -->
+  <g transform="translate(600,254)" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">
+    <rect x="-252" y="-15" width="144" height="30" rx="15" fill="#0c3b66" stroke="#76efff" stroke-width="1.2" opacity="0.92" />
+    <text x="-180" y="5" fill="#d8fcff">Three.js 0.186.1</text>
+
+    <rect x="-92" y="-15" width="184" height="30" rx="15" fill="#0c3b66" stroke="#58ffd8" stroke-width="1.2" opacity="0.92" />
+    <text x="0" y="5" fill="#c8fff1">Adaptive Web Audio</text>
+
+    <rect x="108" y="-15" width="144" height="30" rx="15" fill="#0c3b66" stroke="#ffd86e" stroke-width="1.2" opacity="0.92" />
+    <text x="180" y="5" fill="#fff0be">Self-Hosted ESM</text>
+  </g>
+
+  <!-- Outer Crystalline Border -->
+  <rect x="1" y="1" width="1198" height="318" rx="22" fill="none" stroke="#8cf3ff" stroke-opacity="0.38" stroke-width="2" />
+</svg>
