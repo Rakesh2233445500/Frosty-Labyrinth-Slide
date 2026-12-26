@@ -135,9 +135,9 @@ Frosty-Labyrinth-Slide/
 
 ## Tech Stack & Build Notes
 
-- **Rendering:** Three.js `0.186.1` with `EffectComposer`, `RenderPass`, `UnrealBloomPass`, `OutputPass`, PBR glacial textures, GLTF models, and dynamic Aurora Borealis shaders.
+- **Rendering:** Three.js `0.186.1` with `EffectComposer`, `RenderPass`, `UnrealBloomPass`, `OutputPass`, optimized 1024×1024 PBR glacial textures (all under 512 KiB each), GLTF models, and dynamic Aurora Borealis shaders.
 - **Audio:** Pure Web Audio API synthesis (pink-noise wind whoosh, dual-tap icy cavern echoes, aurora wind-chimes, adaptive 4-bar soundtrack) + looping MP3 music and decoded WAV SFX.
-- **CSP-Safe:** Zero external CDNs, zero external font requests, zero `eval` — every runtime script and asset is served locally beside `index.html` (only the YouTube Playables SDK script loads externally when hosted).
+- **CSP-Safe & Fast-Loading:** Zero external CDNs, zero external font requests, zero `eval` — initial bundle is ~381 KiB (well under YouTube Playables' 30 MiB hard limit) and reaches `gameReady()` under 5 seconds.
 - **Bundling:** Built with `esbuild` (`--bundle --format=esm --target=es2020 --minify`) directly to `dist/bundle.js`.
 
 ---

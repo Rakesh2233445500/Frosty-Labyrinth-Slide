@@ -260,7 +260,8 @@ class FrostyLabyrinthGame {
   constructor(container: HTMLElement, uiRoot: HTMLElement) {
     installGlobalErrorHandlers();
     this.scene3d = new Scene3D(container);
-    this.audio = new AudioManager(isInPlayablesEnv() ? !getInitialAudioEnabled() : false);
+    const initialYtAudioEnabled = isInPlayablesEnv() ? getInitialAudioEnabled() : true;
+    this.audio = new AudioManager(!initialYtAudioEnabled);
 
     this.ui = new UIController(uiRoot, {
       onStartGame: () => this.startGame(),
@@ -400,12 +401,7 @@ class FrostyLabyrinthGame {
         this.customMaze = cloneCustomMaze(loaded.customMaze);
       }
       this.fishingSession.syncKnownSpecies(loaded.fishing?.caughtSpecies ?? []);
-      if (isInPlayablesEnv()) {
-        // Inside YouTube Playables, startup audio strictly follows ytgame.system.isAudioEnabled()
-        const ytAudioEnabled = getInitialAudioEnabled();
-        this.audio.setSystemAudioEnabled(ytAudioEnabled);
-        this.ui.setMuted(!ytAudioEnabled);
-      } else {
+      if (!isInPlayablesEnv()) {
         this.audio.setMuted(loaded.muted);
         this.ui.setMuted(loaded.muted);
       }

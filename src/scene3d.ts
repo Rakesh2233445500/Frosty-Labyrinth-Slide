@@ -438,9 +438,9 @@ export class Scene3D {
       return t;
     };
 
-    const floorAlbedo = loadTex('assets/textures/ice_floor.png', true, 3.2);
-    const floorNormal = loadTex('assets/textures/ice_floor_normal.png', false, 3.2);
-    const floorRough = loadTex('assets/textures/ice_floor_roughness.png', false, 3.2);
+    const floorAlbedo = loadTex('assets/textures/ice_floor.jpg', true, 3.2);
+    const floorNormal = loadTex('assets/textures/ice_floor_normal.jpg', false, 3.2);
+    const floorRough = loadTex('assets/textures/ice_floor_roughness.jpg', false, 3.2);
 
     this.iceFloorMat = new THREE.MeshPhysicalMaterial({
       color: new THREE.Color(0x4ba8dc),
@@ -514,9 +514,9 @@ export class Scene3D {
         );
     };
 
-    const wallAlbedo = loadTex('assets/textures/glacial_ice_wall.png', true, 0.24);
-    const wallNormal = loadTex('assets/textures/glacial_ice_wall_normal.png', false, 0.24);
-    const wallRough = loadTex('assets/textures/glacial_ice_wall_roughness.png', false, 0.24);
+    const wallAlbedo = loadTex('assets/textures/glacial_ice_wall.jpg', true, 0.24);
+    const wallNormal = loadTex('assets/textures/glacial_ice_wall_normal.jpg', false, 0.24);
+    const wallRough = loadTex('assets/textures/glacial_ice_wall_roughness.jpg', false, 0.24);
 
     this.iceWallMat = new THREE.MeshPhysicalMaterial({
       color: new THREE.Color(0x56c8f8),
